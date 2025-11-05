@@ -11,7 +11,7 @@ def fibo(n):
     for i in range(n):
         print(a, end=" ")
         a, b = b, a + b
-print("=== Deret Fibonacci ===")
+print("=== Program Deret Fibonacci ===")
 fibo(5)
 
 #2 
@@ -22,9 +22,9 @@ def volumetabung(jarijari, tinggi):
     volume = luasalas * tinggi
     return volume
 
-hasil = volumetabung(7, 15)
-print("\n \n=== Volume Tabung ===")
-print(f"Volume Tabungnya adalah {hasil} cm^3")
+result = volumetabung(7, 15)
+print("\n \n=== Program Volume Tabung ===")
+print(f"Volume Tabungnya adalah {result} cm^3")
 
 #3
 def jumlahtotal(list):
@@ -36,8 +36,8 @@ def rerata(list):
 
 def main():
     print("\n=== Program Penghitungan ===")
-    inpangka = input("Masukkan angka dipisah koma(ex: 1,1,1,1,1): ")
-    angka = [int(i.strip()) for i in inpangka.split(',')]
+    inputangka = input("Masukkan angka dipisah koma(ex: 1,1,1,1,1): ")
+    angka = [int(i.strip()) for i in inputangka.split(',')]
 
     total = jumlahtotal(angka)
     rata = rerata(angka)
